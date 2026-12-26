@@ -1,0 +1,8 @@
+Kirana10_Round1_Dataset/
+data/
+outputs/cleaned/
+*.csv
+*.zip
+*.pdf
+.DS_Store
+__pycache__/
