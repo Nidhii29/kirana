@@ -49,3 +49,15 @@ python3 03_part_b.py
 - `outputs/part_a_answers.md` — Verified answers A1–A10 formatted to exact PDF precision.
 - `outputs/part_b_summary.md` — Exact Sep→Nov CM/order waterfall bridge, executive verdicts, and ranked 90-day plan.
 - `outputs/charts/*.png` — 8 Board Report figures covering dashboard trust, waterfall bridge, FEST50, App v5.0 Simpson's Paradox, Hyderabad fraud ring, store operations (`B03`), marketing CAC vs. LTV, and the 90-day action plan.
+
+## Interactive Board Dashboard (`dashboard/`)
+
+Static, Vercel-ready React + Vite + Tailwind + Recharts app powered strictly by aggregated, non-PII JSON (`dashboard/src/data/dashboard_data.json`):
+
+```bash
+python3 export_dashboard_data.py
+cd dashboard && npm install && npm run build
+```
+
+Deploy to Vercel by setting the **Root Directory** to `dashboard` (Vite preset auto-detected; `vercel.json` handles SPA routing).
+

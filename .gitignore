@@ -6,3 +6,7 @@ outputs/cleaned/
 *.pdf
 .DS_Store
 __pycache__/
+dashboard/node_modules/
+dashboard/dist/
+dashboard/node_modules/
+dashboard/dist/
